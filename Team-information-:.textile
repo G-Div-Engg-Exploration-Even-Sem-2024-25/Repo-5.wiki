@@ -1,0 +1,6 @@
+| S.No | Name                    | USN           | Gmail                      |
+| 1    | PRIYANKA B PATIL        | 01fe24bme034  | 01fe24bme034@kletech.ac.in |
+| 2    | ANANYA                  | 01fe24bme033  | janesmith@gmail.com        |
+| 3    | SRIHARI                 | 01fe24bme     | alicejohnson@gmail.com     |
+| 4    | CHEATEN                 | 01fe24bme     | janesmith@gmail.com        |
+| 5    | ABHAY                   | o1fe24bme     | alicejohnson@gmail.com     |
