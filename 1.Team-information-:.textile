@@ -1,6 +1,6 @@
-| S.No | Name                    | USN           | Gmail                      |
-| 1    | PRIYANKA B PATIL        | 01fe24bme034  | 01fe24bme034@kletech.ac.in |
-| 2    | ANANYA                  | 01fe24bme033  | janesmith@gmail.com        |
-| 3    | SRIHARI                 | 01fe24bme     | alicejohnson@gmail.com     |
-| 4    | CHEATEN                 | 01fe24bme     | janesmith@gmail.com        |
-| 5    | ABHAY                   | o1fe24bme     | alicejohnson@gmail.com     |
+| S.No | Name                    | USN              | Gmail                      |
+| 1    | PRIYANKA B PATIL        | 01fe24bme034     | 01fe24bme034@kletech.ac.in |
+| 2    | ANANYA KAMANAHALLI      | 01fe24bme033     | 01fe24bme033@kletech.ac.in |
+| 3    | SRIHARI NARI            | 01fe24bme030     | 01fe24bme030@kletech.ac.in |
+| 4    | CHEATEN TAMBE           | 01fe24bme019     | 01fe24bme019@kletech.ac.in |
+| 5    | ABHAY KULKARNI          | o1fe24bme018     | 01fe24bme018@kletech.ac.in |
