@@ -1,4 +1,4 @@
-| S.No | Name                    | USN              | Gmail                      |
+* | S.No | Name                    | USN              | Gmail                      |
 | 1    | PRIYANKA B PATIL        | 01fe24bme034     | 01fe24bme034@kletech.ac.in |
 | 2    | ANANYA KAMANAHALLI      | 01fe24bme033     | 01fe24bme033@kletech.ac.in |
 | 3    | SRIHARI NARI            | 01fe24bme030     | 01fe24bme030@kletech.ac.in |
@@ -22,17 +22,39 @@ Q.No	Question	                 Answer	                         Objective	       
             size of the cradle?    		
 
  
-4	What should be the maximum  The prototype should be built
-         cost for building the               within Rs.5000 to 8000                                                                           ✅
-           prototype?	                         
-        
-It should run on a 12V DCThe prototype should be built within Rs.5000 to 8000			✅
-It should run on a 12V DC adapter or a rechargeable battery	 adapter or a rechargeable battery			✅
-5	What is the primary function of automated cradle?	The motor should consume less than 10W for efficiency			✅
-6	What type of motion should the cradle have?	It should weigh less than 8 kg for easy portability			✅
-7	What should be the ideal size of the cradle?	The motor should operate at less than 40 db for quiet performance			✅
-A sound sensor should detect the noise levels above 60 db			✅
-A microcontroller (Arduino) with a motor driver should regulate movement		✅	
-Yes, there should be at least three speed levels		✅	
-A weight sensor should stop the rocking if the baby is removed		✅	
+4	What should be the maximum    The prototype should be built                                                                           ✅
+         cost for building the               within Rs.5000 to 8000                                                                           
+           prototype?	               It should run on a 12V DC                                                                              ✅              
+                                         adapter or a rechargeable battery    
 
+
+5	What is the primary function    The motor should consume less                                                                         ✅
+         should the cradle have?             than 10W for efficiency       
+                         			
+	 	                        
+                                             
+6	What type of motion              It should weigh less than                                                                            ✅
+        should the cradle have?           8 kg for easy portability               
+	 		                                 
+ 	              			
+7	What should be the ideal         The motor should operate at                                                                          ✅
+         size of the cradle?                less than 40 db for quiet   
+	 			             performance	               
+                                     	
+                    
+	 			          A sound sensor should detect                                            ✅
+                                         the noise levels above 60 db
+			                                                                                                        
+			                                                                                                   
+5    What is he primary function         A microcontroller (Arduino) with                                         ✅
+      of automated cradle?              a motor driver should regulate movement
+    			                                                                                         
+
+6    What type of motion should           Yes, there should be at                                                 ✅
+       the cradle have?                  least three speed levels
+   			  
+                                   A weight sensor should stop the rocking                                        ✅
+                                          if the baby is removed			
+
+7   what should be the maximum                                                                                    ✅
+   cost for building the prototype?
