@@ -4,3 +4,35 @@
 | 3    | SRIHARI NARI            | 01fe24bme030     | 01fe24bme030@kletech.ac.in |
 | 4    | CHEATEN TAMBE           | 01fe24bme019     | 01fe24bme019@kletech.ac.in |
 | 5    | ABHAY KULKARNI          | o1fe24bme018     | 01fe24bme018@kletech.ac.in |
+
+
+
+Table: Team Number -05 Requirements
+Q.No	Question	                 Answer	                         Objective	                  Function	                 Constraint
+1	What is the primary          To automatically rock a                 ✅	
+        function of automated       baby to sleep while ensuring 
+          cradle?	             comfort and safety	 
+                            
+                              		
+2      What type of motion
+        should the cradle have?	   The cradle should have gentle
+                                   linear or pendulum rocking motion	      ✅		
+
+3      What should be the ideal     It should be a compact design             ✅
+            size of the cradle?    		
+
+ 
+4	What should be the maximum  The prototype should be built
+         cost for building the               within Rs.5000 to 8000                                                                           ✅
+           prototype?	                         
+        
+It should run on a 12V DCThe prototype should be built within Rs.5000 to 8000			✅
+It should run on a 12V DC adapter or a rechargeable battery	 adapter or a rechargeable battery			✅
+5	What is the primary function of automated cradle?	The motor should consume less than 10W for efficiency			✅
+6	What type of motion should the cradle have?	It should weigh less than 8 kg for easy portability			✅
+7	What should be the ideal size of the cradle?	The motor should operate at less than 40 db for quiet performance			✅
+A sound sensor should detect the noise levels above 60 db			✅
+A microcontroller (Arduino) with a motor driver should regulate movement		✅	
+Yes, there should be at least three speed levels		✅	
+A weight sensor should stop the rocking if the baby is removed		✅	
+
