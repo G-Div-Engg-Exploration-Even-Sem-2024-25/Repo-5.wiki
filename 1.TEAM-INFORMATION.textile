@@ -1,4 +1,4 @@
-* | S.No | Name                    | USN              | Gmail                      |
+| S.No | Name                    | USN              | Gmail                      |
 | 1    | PRIYANKA B PATIL        | 01fe24bme034     | 01fe24bme034@kletech.ac.in |
 | 2    | ANANYA KAMANAHALLI      | 01fe24bme033     | 01fe24bme033@kletech.ac.in |
 | 3    | SRIHARI NARI            | 01fe24bme030     | 01fe24bme030@kletech.ac.in |
@@ -8,10 +8,10 @@
 
 
 Table: Team Number -05 Requirements
-Q.No	Question	                 Answer	                         Objective	                  Function	                 Constraint
-1	What is the primary          To automatically rock a                 ✅	
-        function of automated       baby to sleep while ensuring 
-          cradle?	             comfort and safety	 
+Q.No |	Question	                 Answer	                         Objective	                  Function	                 Constraint
+1    |	What is the primary          To automatically rock a                 ✅	
+     |  function of automated       baby to sleep while ensuring 
+     |    cradle?	             comfort and safety	 
                             
                               		
 2      What type of motion
