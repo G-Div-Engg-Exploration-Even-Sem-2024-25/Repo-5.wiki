@@ -8,42 +8,43 @@
 
 
 Table: Team Number -05 Requirements
-Q.No |	Question	                 Answer	                         Objective	                  Function	                 Constraint
-1    |	What is the primary          To automatically rock a                 ✅	
-     |  function of automated       baby to sleep while ensuring 
-     |    cradle?	             comfort and safety	 
+Q.No |	Question	           |      Answer	                         Objective	                  Function	                 Constraint
+1    |	What is the primary        |  To automatically rock a                 ✅	
+     |  function of automated      | baby to sleep while ensuring 
+     |    cradle?	           | comfort and safety	 
                             
                               		
-2      What type of motion
-        should the cradle have?	   The cradle should have gentle
-                                   linear or pendulum rocking motion	      ✅		
+2    |  What type of motion
+     |  should the cradle have?	  | The cradle should have gentle
+                                  | linear or pendulum rocking motion	      ✅		
 
-3      What should be the ideal     It should be a compact design             ✅
-            size of the cradle?    		
+3    |  What should be the ideal  |  It should be a compact design             ✅
+     |       size of the cradle?  |  		
 
  
-4	What should be the maximum    The prototype should be built                                                                           ✅
-         cost for building the               within Rs.5000 to 8000                                                                           
-           prototype?	               It should run on a 12V DC                                                                              ✅              
-                                         adapter or a rechargeable battery    
+4    |
+     | 	What should be the maximum |  The prototype should be built                                                                           ✅
+     |    cost for building the    |           within Rs.5000 to 8000                                                                           
+     |      prototype?	           |    It should run on a 12V DC                                                                              ✅              
+                                   |      adapter or a rechargeable battery    
 
 
-5	What is the primary function    The motor should consume less                                                                         ✅
-         should the cradle have?             than 10W for efficiency       
+5    |	What is the primary function |    The motor should consume less                                                                         ✅
+     |    should the cradle have?    |         than 10W for efficiency       
                          			
 	 	                        
                                              
-6	What type of motion              It should weigh less than                                                                            ✅
-        should the cradle have?           8 kg for easy portability               
+6    |	What type of motion          |    It should weigh less than                                                                            ✅
+     |   should the cradle have?     |      8 kg for easy portability               
 	 		                                 
  	              			
-7	What should be the ideal         The motor should operate at                                                                          ✅
-         size of the cradle?                less than 40 db for quiet   
-	 			             performance	               
+7    |	What should be the ideal     |   The motor should operate at                                                                          ✅
+     |    size of the cradle?        |        less than 40 db for quiet   
+	 			     |       performance	               
                                      	
                     
-	 			          A sound sensor should detect                                            ✅
-                                         the noise levels above 60 db
+	 			     |    A sound sensor should detect                                            ✅
+                                     |    the noise levels above 60 db
 			                                                                                                        
 			                                                                                                   
 5    What is he primary function         A microcontroller (Arduino) with                                         ✅
