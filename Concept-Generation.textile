@@ -1,22 +1,12 @@
 # Activity 1 - TEAM 5
 
-| No. | Functions from User Perspective  --| Functions from Designer Perspective   |
+| No. | Functions from User Perspective  | Functions from Designer Perspective   |
 |-----|----------------------------------|---------------------------------------|
 | 1   | Swinging of cradle.              | Mechanism.                            |
 | 2   | Indication                       | Automatic rocking stop.               |
 | 3   |                                  | Music playback.                       |
 | 4   |                                  | Protection.                           |
 | 5   |                                  | Monitoring System.                    |
-| 6   |                                  |                                       |
-| 7   |                                  |                                       |
-| 8   |                                  |                                       |
-| 9   |                                  |                                       |
-| 10  |                                  |                                       |
-| 11  |                                  |                                       |
-| 12  |                                  |                                       |
-| 13  |                                  |                                       |
-| 14  |                                  |                                       |
-| 15  |                                  |                                       |
 
 
 # Activity 3: Morphological Chart
