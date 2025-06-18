@@ -5,22 +5,10 @@
 | User friendly  | 7       |
 | Portability    | 5       |
 | Aesthetics     | 6       |
-| Cost           | 6       |
+ 
+SELECTED CONCEPT
 
-
-# Task 2 - Pugh Chart for 4 Alternative Cradle Designs
-
-| Design Objectives | Weights | Parental Motorised | Smart IOT Cradle | Energy Efficient Cradle  | Adaptive Smart Cradle |
-| Safety            | 9       | (++)               | (+)              | (0)                      | DATUM                 |
-| User friendly     | 7       | (++)               | (0)              | (-)                      | DATUM                 |
-| Portability       | 5       | (0)                | (-)              | (--)                     | DATUM                 |
-| Aesthetics        | 6       | (++)               | (+)              | (0)                      | DATUM                 |
-| Cost              | 6       | (0)                | (0)              | (--)                     | DATUM                 |
-| **Score (+)**     |         | 38                 | 21               | 6                        | 0                     |
-| **Score (-)**     |         | 6                  | 11               | 22                       | 0                     |
-| **Total**         |         | **32**             | **10**           | **-16**                  | **0**                 |
-
-
+![image](https://github.com/user-attachments/assets/4eb0ea79-bb26-4345-a9ca-c1df884d6e55)
 
 
 # Task 3 - Justification for the Scores Given
