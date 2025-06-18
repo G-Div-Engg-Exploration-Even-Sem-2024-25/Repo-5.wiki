@@ -1,7 +1,6 @@
 # Task 1 - Assign Weights to the Objectives
 
-| Objectives      | Weights |
-
+| Objectives     | Weights |
 | Safety         | 9       |
 | User friendly  | 7       |
 | Portability    | 5       |
@@ -12,7 +11,6 @@
 # Task 2 - Pugh Chart for 4 Alternative Cradle Designs
 
 | Design Objectives | Weights | Parental Motorised | Smart IOT Cradle | Energy Efficient Cradle  | Adaptive Smart Cradle |
-
 | Safety            | 9       | (++)               | (+)              | (0)                      | DATUM                 |
 | User friendly     | 7       | (++)               | (0)              | (-)                      | DATUM                 |
 | Portability       | 5       | (0)                | (-)              | (--)                     | DATUM                 |
