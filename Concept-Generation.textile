@@ -34,7 +34,7 @@
 # Semi Automatic Cradle
 
 | Category              | Components                                                                            |
-|-----------------   ---|---------------------------------------------------------------------------------------|
+|-----------------------|---------------------------------------------------------------------------------------|
 | **Rocking Mechanism** | - Crank Rocker Mechanism  <br> - Slider Crank Mechanism <br> - Cam Follower Mechanism |
 | **Motor Control**     | - DC Gear Motor <br> - Servo Motor <br> - Stepper Motor                               |
 | **Indication**        | - Load Cells <br> - IR Sensor <br> - Ultrasonic Sensor                                |
