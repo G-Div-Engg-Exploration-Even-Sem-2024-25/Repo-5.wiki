@@ -33,6 +33,6 @@ The cradle should provide automatic rocking to soothe the baby without manual ef
 |should the rocking speed be adjustable?                     |yes,there should be at least three speed levels                             |
 |how should the cradle ensure the safety?                    |A weight sensor should stop the rocking if the baby is removed              |
 
-**CONSTRAINT**
+**FUNCTIONS**
  
 The cradle should have a  .a microcontroller  with a motor driver should control the rocking motion, rocking speed be adjustable  at least three speed levels  , a safety mechanism using a weight sensor should stop rocking when the baby is removed to prevent unnecessary movement.
