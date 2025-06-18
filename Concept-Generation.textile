@@ -1,7 +1,6 @@
 # Activity 1 - TEAM 5
 
 | No. | Functions from User Perspective  | Functions from Designer Perspective   |
-|-----|----------------------------------|---------------------------------------|
 | 1   | Swinging of cradle.              | Mechanism.                            |
 | 2   | Indication                       | Automatic rocking stop.               |
 | 3   |                                  | Music playback.                       |
@@ -12,7 +11,6 @@
 # Activity 3: Morphological Chart
 
 | Serial No. | Subfunctions         | Means 1                   | Means 2                   | Means 3                   | Means 4     |
-|------------|----------------------|---------------------------|---------------------------|---------------------------|-------------|
 | 1          | Rocking mechanism    | Crank rocker mechanism    | Slider crank mechanism    | Cam-follower mechanism    |             |
 | 2          | Motion               | DC Gear Motor             | Servo Motor               | Stepper Motor             |             |
 | 3          | Indication           | IR-Sensor                 | Ultrasonic Sensor         | Load cells                |             |
@@ -21,7 +19,6 @@
 # Concept Design
 
 | Serial No. | Subfunctions        | Concept 1                  | Concept 2                  | Concept 3                  | Concept 4   |
-|------------|---------------------|----------------------------|----------------------------|----------------------------|-------------|
 | 1          | Rocking mechanism   | Crank-rocker Mechanism     | Slider Crank Mechanism     | Cam follower Mechanism     |             |
 | 2          | Motion              | DC-Gear Motor              | Servo Motor                | Stepper Motor              |             |
 | 3          | Indication          | IR-Sensor                  | Ultrasonic Sensor          | Load cells                 |             |
@@ -34,7 +31,6 @@
 # Semi Automatic Cradle
 
 | Category              | Components                                                                            |
-|-----------------------|---------------------------------------------------------------------------------------|
 | **Rocking Mechanism** | - Crank Rocker Mechanism  <br> - Slider Crank Mechanism <br> - Cam Follower Mechanism |
 | **Motor Control**     | - DC Gear Motor <br> - Servo Motor <br> - Stepper Motor                               |
 | **Indication**        | - Load Cells <br> - IR Sensor <br> - Ultrasonic Sensor                                |
