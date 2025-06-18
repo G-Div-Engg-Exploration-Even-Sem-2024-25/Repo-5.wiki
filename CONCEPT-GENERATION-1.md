@@ -50,3 +50,15 @@ Presented in exhibition, appreciated for blending mechanical design with electro
 
 
 ##**CONCEPT DESIGN**
+# Concept Design
+
+| Serial No. | Subfunctions        | Concept 1                  | Concept 2                  | Concept 3                  | Concept 4   |
+|------------|---------------------|----------------------------|----------------------------|----------------------------|-------------|
+| 1          | Rocking mechanism   | Crank-rocker Mechanism     | Slider Crank Mechanism     | Cam follower Mechanism     |             |
+| 2          | Motion              | DC-Gear Motor              | Servo Motor                | Stepper Motor              |             |
+| 3          | Indication          | IR-Sensor                  | Ultrasonic Sensor          | Load cells                 |             |
+
+## **FUNCTION TREE**
+
+![image](https://github.com/user-attachments/assets/890ed20d-52e7-40fd-8b23-d30d39b9ab80)
+
