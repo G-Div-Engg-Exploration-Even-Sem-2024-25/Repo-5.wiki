@@ -22,15 +22,9 @@
 | 1          | Rocking mechanism   | Crank-rocker Mechanism     | Slider Crank Mechanism     | Cam follower Mechanism     |             |
 | 2          | Motion              | DC-Gear Motor              | Servo Motor                | Stepper Motor              |             |
 | 3          | Indication          | IR-Sensor                  | Ultrasonic Sensor          | Load cells                 |             |
-| 4          |                     |                            |                            |                            |             |
-| 5          |                     |                            |                            |                            |             |
-| 6          |                     |                            |                            |                            |             |
-| 7          |                     |                            |                            |                            |             |
 
 
 # Semi Automatic Cradle
+![image](https://github.com/user-attachments/assets/324404e2-f7e9-4063-8af7-24132cce030a)
 
-| Category              | Components                                                                            |
-| **Rocking Mechanism** | - Crank Rocker Mechanism  <br> - Slider Crank Mechanism <br> - Cam Follower Mechanism |
-| **Motor Control**     | - DC Gear Motor <br> - Servo Motor <br> - Stepper Motor                               |
-| **Indication**        | - Load Cells <br> - IR Sensor <br> - Ultrasonic Sensor                                |
+
