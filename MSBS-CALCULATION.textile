@@ -1,6 +1,0 @@
-# Activity 3: Interaction Details
-
-| From / To     | To: Subsystem 1 | To: Subsystem 2 | To: Subsystem 3 |
-| **From: Subsystem 1** | -                | ✅ Spatial, Data, Material | ✅ Data |
-| **From: Subsystem 2** | ✅ Spatial, Data, Material | -                | ✅ Spatial, Data |
-| **From: Subsystem 3** | ✅ Spatial, Data | ✅ Spatial, Data | -                |
