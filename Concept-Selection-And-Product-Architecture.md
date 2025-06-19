@@ -1,15 +1,17 @@
-# Task 1 - Assign Weights to the Objectives
+**# Task 1 - Assign Weights to the Objectives**
 
 | Objectives     | Weights |
+|----------------|---------|
 | Safety         | 9       |
 | User friendly  | 7       |
 | Portability    | 5       |
 | Aesthetics     | 6       |
 
 
-###  Task 2: Pugh Chart for the 4 Alternative Cradle Designs
+###  **Task 2: Pugh Chart for the 4 Alternative Cradle Designs**
 
 | **Design Objectives** | **Weights** | **Parental Motorised Cradle** | **Smart IoT Cradle** | **Energy Efficient Cradle** | **Adaptive Smart Cradle** |
+|-----------------------|-------------|-------------------------------|----------------------|-----------------------------|---------------------------|
 | Safety                | 9           | ++                            | +                    | 0                           | DATUM                     |
 | User friendly         | 7           | ++                            | +                    | 0                           | DATUM                     |
 | Portability           | 5           | 0                             | 0                    | -                           | DATUM                     |
@@ -19,8 +21,13 @@
 | **Score (+)**         |             | 38                            | 21                   | 6                           | 0                         |
 | **Score (-)**         |             | 6                             | 11                   | 22                          | 0                         |
 | **Total**             |             | **32**                        | **10**               | **-16**                     | **0**                     |
+
+**GENERATED CONCEPTS**
+
+![image](https://github.com/user-attachments/assets/6704d43d-13ea-4ffd-8147-54d8b7ba9935)
+
  
-SELECTED CONCEPT
+**SELECTED CONCEPT**
 
 ![image](https://github.com/user-attachments/assets/4eb0ea79-bb26-4345-a9ca-c1df884d6e55)
 
@@ -29,6 +36,7 @@ SELECTED CONCEPT
 # Task 3 - Justification for the Scores Given
 
 | Design No. | Objective         | Score Allocated  | Justification for the Score                                             |
+|------------|-------------------|------------------|-------------------------------------------------------------------------|
 | 1          | Safety            | (++)             | Has more safety features compared to other four.                        |
 |            | User friendly     | (++)             | Easy usage compared to all the four.                                    |
 |            | Portability       | 0                | Similar to datum.                                                       |
